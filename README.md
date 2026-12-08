@@ -1,5 +1,7 @@
 # Durable Underwriting AI Agent
 
+![CI](https://github.com/dikrisyarif/durable-underwriting-agent/actions/workflows/ci.yml/badge.svg)
+
 Production-grade AI credit underwriting orchestration service built with **Python**, **FastAPI**, **Temporal (Durable Execution)**, and **Google Gemini Structured Outputs**.
 
 Designed to solve real-world financial AI reliability challenges: transient LLM API outages, schema hallucinations, PII log leakage, and human-in-the-loop (HITL) escalation for ambiguous credit applications.
